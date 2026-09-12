@@ -11,6 +11,14 @@ class Mfc < Formula
   license "MIT"
   head "https://github.com/MFlowCode/MFC.git", branch: "master"
 
+  bottle do
+    root_url "https://github.com/MFlowCode/homebrew-mfc/releases/download/mfc-5.7.0"
+    rebuild 1
+    sha256 cellar: :any, arm64_tahoe:   "0f34b6196523a494448522be18ae70f0fe19614b7ec3eda03319567a9b80738d"
+    sha256 cellar: :any, arm64_sequoia: "5244466696933504ae6d993b08ce5f4e4e5371ab3b631cc5c6d8459c5ca4978c"
+    sha256 cellar: :any, arm64_sonoma:  "c8dbe34bfc16fb708a54e86bcecd8abbc0563801783259f92b40e0c803b08ead"
+  end
+
 
 
 
