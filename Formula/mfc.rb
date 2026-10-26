@@ -6,18 +6,11 @@
 class Mfc < Formula
   desc "Exascale multiphase/multiphysics compressible flow solver"
   homepage "https://mflowcode.github.io/"
-  url "https://github.com/MFlowCode/MFC/archive/refs/tags/v5.7.0.tar.gz"
-  sha256 "31a3173ff9ff21c13ac2e2e14bad719933618e25a7c7d9f5ad1a07d47129579e"
+  url "https://github.com/MFlowCode/MFC/archive/refs/tags/v5.7.1.tar.gz"
+  sha256 "38cdb8eae3c6e9e939615d785e760e7756848735b6e71b7ead7d0c36beed6f36"
   license "MIT"
   head "https://github.com/MFlowCode/MFC.git", branch: "master"
 
-  bottle do
-    root_url "https://github.com/MFlowCode/homebrew-mfc/releases/download/mfc-5.7.0"
-    rebuild 1
-    sha256 cellar: :any, arm64_tahoe:   "0f34b6196523a494448522be18ae70f0fe19614b7ec3eda03319567a9b80738d"
-    sha256 cellar: :any, arm64_sequoia: "5244466696933504ae6d993b08ce5f4e4e5371ab3b631cc5c6d8459c5ca4978c"
-    sha256 cellar: :any, arm64_sonoma:  "c8dbe34bfc16fb708a54e86bcecd8abbc0563801783259f92b40e0c803b08ead"
-  end
 
 
 
