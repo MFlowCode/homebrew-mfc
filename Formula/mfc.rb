@@ -6,8 +6,8 @@
 class Mfc < Formula
   desc "Exascale multiphase/multiphysics compressible flow solver"
   homepage "https://mflowcode.github.io/"
-  url "https://github.com/MFlowCode/MFC/archive/refs/tags/v5.7.1.tar.gz"
-  sha256 "38cdb8eae3c6e9e939615d785e760e7756848735b6e71b7ead7d0c36beed6f36"
+  url "https://github.com/MFlowCode/MFC/archive/refs/tags/v5.8.0.tar.gz"
+  sha256 "d30a3dc434ece11fab17f1bcf2c783463534f612f3b7a463e329c776bc8ac14d"
   license "MIT"
   head "https://github.com/MFlowCode/MFC.git", branch: "master"
 
